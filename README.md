@@ -15,6 +15,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Internship Tracker](https://github.com/AydaNas/internship-tracker) | REST API to track internship applications, with tests, CI/CD pipeline, Docker image on GHCR and Kubernetes manifests | Java, Spring Boot, PostgreSQL, Docker, GitHub Actions, Kubernetes |
 | [GestiBank](https://github.com/AydaNas/GestiBank-) | Banking web app: Angular front end + Spring Boot REST API secured with JWT, containerized and built through CI | Java, Spring Boot, Angular, MySQL, Docker, Jenkins, GitHub Actions |
 | [SmsRouting](https://github.com/AydaNas/SmsRouting) | Distributed SMS routing between simulated antennas and mobile users over a message broker | Java, RabbitMQ, Jackson |
 | [5GScadaTest](https://github.com/AydaNas/5GScadaTest) | Research testbed (LIG internship): IEC 60870-5-104 SCADA traffic over an emulated 5G network, MITM injection attack and HMAC-based defence | Python, Scapy, Docker, Open5GS, Linux namespaces |
