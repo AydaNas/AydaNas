@@ -1,27 +1,22 @@
-## Hi, I'm Ayda 👋
+# Ayda Nassir
 
-**M2 student in Cloud Computing & Data Infrastructures** at Ensimag – Université Grenoble Alpes (MOSIG).  
-🔎 Looking for a **4–6 month end-of-studies internship in 2027**: Java full-stack · back-end · DevOps / Cloud.  
-📍 Grenoble · Lyon · Paris · remote
+I'm in the final year of the MOSIG master's at Ensimag / Université Grenoble Alpes, specializing in cloud and data infrastructure. Most of what's here is Java and Spring Boot, with more DevOps and cloud work lately.
 
-### 🛠️ Tech stack
+I'm looking for an end-of-studies internship (4 to 6 months, starting early 2027) in DevOps, Java back-end or full-stack. I'm based in Grenoble and open to Lyon, Paris or remote.
 
-- **Back-end:** Java · Spring Boot · Spring Security (JWT) · Node.js / Express · REST APIs · RabbitMQ · Python
-- **Front-end:** Angular · TypeScript
-- **DevOps & Cloud:** Docker · Jenkins · GitLab CI · GitHub Actions · SonarQube · Git · Linux · Kubernetes, Terraform & GCP (learning)
-- **Data:** MySQL · MongoDB
+## Projects
 
-### 🚀 Featured projects
+- [internship-tracker](https://github.com/AydaNas/internship-tracker): Spring Boot API for tracking internship applications. It has tests, a GitHub Actions pipeline that pushes the image to GHCR, and Kubernetes manifests.
+- [GestiBank](https://github.com/AydaNas/GestiBank-): banking app with an Angular front end and a Spring Boot back end using JWT auth. Still in progress.
+- [5GScadaTest](https://github.com/AydaNas/5GScadaTest): from my LIG internship. It sends SCADA traffic (IEC 60870-5-104) over an emulated 5G network built with Open5GS, runs a man-in-the-middle injection attack against it, and adds an HMAC-based defence.
+- [SmsRouting](https://github.com/AydaNas/SmsRouting): routes SMS between simulated antennas and phones over RabbitMQ.
+- [ChatApp_RMI](https://github.com/AydaNas/ChatApp_RMI): multi-room chat with a Java RMI server and a Swing client.
+- [ParallelProgramingLab](https://github.com/AydaNas/ParallelProgramingLab): parallel sorting with OpenMP, plus benchmarks.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Internship Tracker](https://github.com/AydaNas/internship-tracker) | REST API to track internship applications, with tests, CI/CD pipeline, Docker image on GHCR and Kubernetes manifests | Java, Spring Boot, PostgreSQL, Docker, GitHub Actions, Kubernetes |
-| [GestiBank](https://github.com/AydaNas/GestiBank-) | Banking web app: Angular front end + Spring Boot REST API secured with JWT, containerized and built through CI | Java, Spring Boot, Angular, MySQL, Docker, Jenkins, GitHub Actions |
-| [SmsRouting](https://github.com/AydaNas/SmsRouting) | Distributed SMS routing between simulated antennas and mobile users over a message broker | Java, RabbitMQ, Jackson |
-| [5GScadaTest](https://github.com/AydaNas/5GScadaTest) | Research testbed (LIG internship): IEC 60870-5-104 SCADA traffic over an emulated 5G network, MITM injection attack and HMAC-based defence | Python, Scapy, Docker, Open5GS, Linux namespaces |
-| [ChatApp_RMI](https://github.com/AydaNas/ChatApp_RMI) | Multi-room chat with a Java RMI server and Swing client | Java, RMI, Maven |
-| [ParallelProgramingLab](https://github.com/AydaNas/ParallelProgramingLab) | Parallel sorting algorithms with OpenMP and performance benchmarks | C, OpenMP, Python |
+## Tools
 
-### 📫 Contact
+Java, Spring Boot and Spring Security, Node/Express, Angular and TypeScript, Python. For builds I use Docker, Jenkins, GitLab CI, GitHub Actions and SonarQube. For data, MySQL, PostgreSQL and MongoDB. I'm currently learning Kubernetes, Terraform and GCP through a cloud course project.
 
-[LinkedIn](https://www.linkedin.com/in/ayda-shafi/) · open to internship opportunities, feel free to reach out!
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ayda-shafi/) · [Portfolio](https://aydanas.github.io)
